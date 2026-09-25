@@ -2,7 +2,7 @@
 
 A simple Python application that generates QR codes from user-provided text, URLs, or any custom data using the `qrcode` library.
 
-## 🚀 Features
+## 🚀 Features....
 
 * Generate QR codes instantly
 * Save QR codes as PNG images
